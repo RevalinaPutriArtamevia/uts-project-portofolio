@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Home</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: radial-gradient(circle at top, #0a2342, #000814);
+            color: #cfe6ff;
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        nav {
+            padding: 15px 40px;
+            background: rgba(0,0,20,0.4);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul { display: flex; gap: 35px; list-style: none; margin: 0; }
+        nav a { text-decoration: none; color: #cfe6ff; transition:.3s; font-weight: 500;}
+        nav a:hover { color:#69a7ff; }
+
+        .home-container {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .welcome-title {
+            font-family: 'Cinzel', serif;
+            font-size: 4rem;
+            color:#69a7ff;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+            text-shadow: 0 0 15px rgba(105, 167, 255, 0.4);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.8;
+            max-width: 600px;
+        }
+
+        .cta-button {
+            margin-top: 30px;
+            padding: 12px 30px;
+            background-color: #69a7ff;
+            color: #000814;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #a0c4ff;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="gallery.html">GALLERY</a></li>
+        </ul>
+    </nav>
+
+    <div class="home-container">
+        <h1 class="welcome-title">Selamat Datang</h1>
+        <p class="subtitle">
+            Jelajahi portofolio saya sebagai pengembang web dan desainer UI/UX. Temukan proyek-proyek terbaru di bidang teknologi dan seni visual.
+        </p>
+        <a href="gallery.html" class="cta-button">Lihat Galeri</a>
+    </div>
+
+</body>
+</html>

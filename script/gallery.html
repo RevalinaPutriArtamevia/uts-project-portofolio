@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Gallery</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: radial-gradient(circle at top, #0a2342, #000814);
+            color: #cfe6ff;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        nav {
+            padding: 15px 40px;
+            background: rgba(0,0,20,0.4);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul { display: flex; gap: 35px; list-style: none; }
+        nav a { text-decoration: none; color: #cfe6ff; transition:.3s; }
+        nav a:hover { color:#69a7ff; }
+
+        .gallery-container {
+            width: 90%;
+            margin: auto;
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.6rem;
+            color:#69a7ff;
+            letter-spacing:2px;
+            margin-bottom:40px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Menggunakan grid untuk tata letak yang responsif */
+            justify-items: center;
+            gap: 40px;
+        }
+
+        .project-card {
+            width: 100%;
+            max-width: 400px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+            overflow: hidden;
+            text-align: left;
+            padding-bottom: 20px;
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+            border-bottom: 3px solid #69a7ff;
+        }
+
+        .project-content {
+            padding: 20px;
+        }
+
+        .project-content h2 {
+            color: #a0c4ff;
+            font-size: 1.3rem;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .project-content p {
+            font-size: 0.9rem;
+            line-height: 1.6;
+            opacity: 0.8;
+            margin-bottom: 15px;
+        }
+
+        .project-content ul {
+            list-style: none;
+            padding-left: 0;
+            font-size: 0.9rem;
+        }
+
+        .project-content ul li::before {
+            content: "•";
+            color: #69a7ff;
+            font-weight: bold;
+            display: inline-block; 
+            width: 1em;
+            margin-left: -1em;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="gallery.html">GALLERY</a></li>
+        </ul>
+    </nav>
+
+    <div class="gallery-container">
+        <h1>Portofolio Proyek Desain & Pengembangan</h1>
+
+        <div class="gallery-grid">
+            
+            <div class="project-card">
+                <img src="../img/project1.jpg" alt="Dashboard Pembelajaran Interaktif">
+                <div class="project-content">
+                    <h2>Judul Proyek: Dashboard Pembelajaran Interaktif (Student Progress Dashboard)</h2>
+                    <p>**Deskripsi Singkat**</p>
+                    <p>
+                        Proyek ini adalah desain Dashboard Pembelajaran (Learning Dashboard) dengan fokus utama pada pengalaman siswa (student experience). Tujuannya adalah menyajikan informasi akademik yang padat dan kompleks menjadi tampilan yang menarik, ramah pengguna, dan memotivasi.
+                    </p>
+                    <p>
+                        **Fitur Utama yang Ditampilkan:**
+                    </p>
+                    <ul>
+                        <li>Personalisasi: Sapaan yang dipersonalisasi ("Hello, Umar") dan penggunaan ilustrasi 3D yang ceria untuk menciptakan mood yang menyenangkan.</li>
+                        <li>Ringkasan Kemajuan: Menampilkan persentase penyelesaian tugas rumah (homework) untuk berbagai mata pelajaran (Matematika, Seni, Kimia, Biologi) dengan deadline yang jelas.</li>
+                        <li>Analisis Keterampilan: Menggunakan sistem rating untuk memvisualisasikan tingkat penguasaan keterampilan penting siswa (Disiplin, Berpikir Kritis, Pemecahan Masalah).</li>
+                        <li>Aktivitas Pembelajaran: Menyajikan grafik tren aktivitas belajar siswa (durasi dalam jam) dari bulan ke bulan, memberikan insight tentang intensitas dan pola belajar.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="../img/project2.jpg" alt="Aplikasi Mobile E-Learning Gamified">
+                <div class="project-content">
+                    <h2>Judul Proyek: Aplikasi Mobile E-Learning Gamified (LearnX Mobile App)</h2>
+                    <p>**Deskripsi Singkat**</p>
+                    <p>
+                        Proyek ini adalah desain antarmuka pengguna (UI) untuk aplikasi mobile e-learning yang berfokus pada motivasi pengguna, pelacakan kemajuan, dan gamifikasi. Desain ini menonjolkan penggunaan warna-warna cerah dan bentuk yang lembut (neomorphism/claymorphism) untuk menciptakan tampilan yang fresh dan youthful.
+                    </p>
+                    <p>
+                        **Tiga Layar Utama Menunjukkan Fokus Desain:**
+                    </p>
+                    <ul>
+                        <li>Layar Kemajuan (Home/Progress): Menampilkan status level dan kegiatan belajar saat ini, dengan widget pemutar audio/video yang dinamis, menunjukkan kegiatan pembelajaran yang sedang berlangsung.</li>
+                        <li>Layar Rencana Belajar (Learning Plan): Merangkum statistik pembelajaran (Total Pelajaran, Selesai, Mendatang) dan menampilkan grafik tren kemajuan rata-rata bulanan. Ini membantu pengguna memvisualisasikan konsistensi dan perkembangan mereka.</li>
+                        <li>Layar Papan Peringkat (Leaderboard): Mengaplikasikan unsur gamifikasi dengan menampilkan peringkat mingguan dan bulanan. Ini mendorong kompetisi yang sehat dan meningkatkan keterlibatan pengguna.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="../img/project3.jpg" alt="Aplikasi Pembacaan Cerita Digital">
+                <div class="project-content">
+                    <h2>Judul Proyek: Aplikasi Pembacaan Cerita Digital (The Story Weaver App)</h2>
+                    <p>**Deskripsi Singkat**</p>
+                    <p>
+                        Proyek ini adalah desain UI/UX untuk aplikasi mobile platform pembacaan cerita digital (e-book/audiobook) yang menonjolkan estetika fantasi dan visual yang kaya. Desain ini menciptakan pengalaman imersif yang bertujuan untuk menarik dan mempertahankan pembaca melalui penggunaan ilustrasi yang menawan dan skema warna ungu yang intens.
+                    </p>
+                    <p>
+                        **Tiga Layar Utama Menunjukkan Fokus Desain:**
+                    </p>
+                    <ul>
+                        <li>Layar Utama (Home/Discover): Menyajikan rekomendasi cerita dalam bentuk card visual yang besar, dilengkapi dengan filter genre, dan menampilkan daftar Penulis Teratas (Top Authors), memberikan navigasi yang mudah dan inspirasi konten.</li>
+                        <li>Layar Detail Buku (Book Details): Menampilkan ilustrasi sampul yang sinematik sebagai header utama, diikuti oleh ringkasan cerita dan statistik interaksi (dibaca, clap, ports). Pengguna dapat langsung memilih untuk Preview atau Listen (menjadi audiobook).</li>
+                        <li>Layar Peningkatan Paket (Upgrade Plan): Menampilkan opsi langganan (Bulanan/Tahunan) dengan *copywriting* yang menekankan nilai jual utama seperti *Seamless Reading Experience* dan *Ad-Free*, dirancang agar proses *upgrade* terasa mudah dan visual.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div> </div> </body>
+</html>
